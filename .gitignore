@@ -1,0 +1,21 @@
+# secrets
+*.p8
+*.pem
+*.key
+AuthKey_*
+.env
+.env.*
+# binaries
+offline-server
+*.exe
+*.test
+# backups
+*.bak
+*.bak-*
+*.bak_*
+*.backup
+*.backup-*
+*.backup_*
+# archives / dumps
+*.tar.gz
+node_modules/
